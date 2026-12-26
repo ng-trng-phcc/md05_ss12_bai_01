@@ -1,0 +1,3 @@
+{"endpoint":"http://127.0.0.1:8080/","status":200,"body":{"service":"rikkei-ss12-bai01-backend","status":"ok","port":8080,"method":"GET","path":"/","host":"127.0.0.1:8080","realIp":null,"peer":"127.0.0.1"}}
+{"endpoint":"http://[::1]:8080/","status":200,"body":{"service":"rikkei-ss12-bai01-backend","status":"ok","port":8080,"method":"GET","path":"/","host":"[::1]:8080","realIp":null,"peer":"::1"}}
+{"endpoint":"http://127.0.0.1:80/","status":200,"body":{"service":"rikkei-ss12-bai01-backend","status":"ok","port":8080,"method":"GET","path":"/","host":"example.com","realIp":"127.0.0.1","peer":"::1"}}

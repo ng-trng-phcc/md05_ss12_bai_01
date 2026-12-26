@@ -1,0 +1,37 @@
+Rikkei DevOps / Module 05 / Session 12 / Exercise 01
+Tanggal: 27-12-2026 (+07:00)
+
+ACTUAL WORKSTATION DOCKER LAB COMMANDS (executed; rootless socket set explicitly)
+DOCKER_HOST=unix:///run/user/1000/docker.sock docker context show
+DOCKER_HOST=unix:///run/user/1000/docker.sock docker info --format '{{json .SecurityOptions}}'
+DOCKER_HOST=unix:///run/user/1000/docker.sock docker ps --format '{{.Names}}\t{{.Ports}}'
+DOCKER_HOST=unix:///run/user/1000/docker.sock docker images --format '{{.Repository}}:{{.Tag}}\t{{.ID}}'
+DOCKER_HOST=unix:///run/user/1000/docker.sock docker image inspect nginx:1.30.9-alpine node:22-alpine --format '{{.RepoTags}} {{json .RepoDigests}} {{.Id}}'
+DOCKER_HOST=unix:///run/user/1000/docker.sock docker compose -p rikkei-ss12-bai01 config --quiet
+DOCKER_HOST=unix:///run/user/1000/docker.sock docker compose -p rikkei-ss12-bai01 up -d --build --wait --wait-timeout 60
+./scripts/verify-nginx-recovery.sh
+docker compose -p rikkei-ss12-bai01 stop nginx
+docker compose -p rikkei-ss12-bai01 exec -T backend node --input-type=module -e 'direct HTTP/IPv6 check, abort timeout 3 s'
+docker compose -p rikkei-ss12-bai01 start nginx
+docker compose -p rikkei-ss12-bai01 exec -T nginx nginx -t -c /lab/candidate-nginx.conf
+docker compose -p rikkei-ss12-bai01 exec -T nginx nginx -t
+docker compose -p rikkei-ss12-bai01 exec -T nginx nginx -s reload
+docker compose -p rikkei-ss12-bai01 exec -T nginx nginx -T
+curl --noproxy '*' --connect-timeout 2 --max-time 5 -i -H 'Host: example.com' http://127.0.0.1:18091/
+docker inspect rikkei-ss12-bai01-nginx
+docker inspect rikkei-ss12-bai01-backend
+docker compose -p rikkei-ss12-bai01 logs --no-color nginx
+./scripts/capture-terminal-evidence.sh
+sha256sum -c homework/session_12/exercise_01/screenshots.sha256  # run from repository root
+
+Comprehensive command argv/exit artifacts are captured from the verification script in docs/evidence/*. The invalid direct nginx -t command above was genuinely executed and returned 1; no reload follows it. The valid nginx -t returned 0. The gated negative and positive experiments, master PID/worker IDs and HTTP bodies are independently recorded in machine-readable/text evidence.
+
+UBUNTU NATIVE PRODUCTION REFERENCE COMMANDS — NOT EXECUTED ON THIS OPEN SUSE HOST
+sudo nginx -t
+sudo nginx -t && sudo systemctl reload nginx
+sudo nginx -t && sudo systemctl start nginx
+sudo nginx -t && sudo systemctl restart nginx
+sudo systemctl status nginx --no-pager
+sudo journalctl -u nginx -n 100 --no-pager
+
+No systemctl, sudo Nginx config or host service command was run. Docker was the verification environment. No command targeted the public example.com website.

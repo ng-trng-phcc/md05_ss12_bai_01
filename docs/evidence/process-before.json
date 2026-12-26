@@ -1,0 +1,18 @@
+{
+  "observed_at": "2026-12-26T19:37:30.146526+00:00",
+  "container_id": "c80e35352b82ed03f16e50f36c7c84ebc7d4b5af3e0f617ad57eb3bba38bf945",
+  "container_started_at": "2026-12-26T19:37:29.639669014Z",
+  "host_master_pid": 280662,
+  "master_pid": 1,
+  "master_start_ticks": 3010498,
+  "master_start_utc": "2026-12-26T19:37:28.980000+00:00",
+  "workers": [
+    7,
+    8
+  ],
+  "backend_id": "0cbfd592104d28ad8a405de5c61504a64248a55095e309eaf896c6674b3a452f",
+  "backend_started_at": "2026-12-26T19:00:29.541707217Z",
+  "backend_host_pid": 209266,
+  "running": true,
+  "backend_running": true
+}

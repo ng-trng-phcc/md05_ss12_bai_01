@@ -1,0 +1,3 @@
+ASSIGNMENT-PROVIDED TEXT — NOT OUTPUT OBSERVED DURING THIS LAB
+
+nginx: [emerg] unexpected "proxy_set_header" in /etc/nginx/sites-enabled/app.conf:7

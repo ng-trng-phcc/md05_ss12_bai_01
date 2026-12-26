@@ -1,0 +1,43 @@
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:29 [notice] 1#1: signal 3 (SIGQUIT) received, shutting down
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:29 [notice] 120#120: gracefully shutting down
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:29 [notice] 121#121: gracefully shutting down
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:29 [notice] 120#120: exiting
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:29 [notice] 121#121: exiting
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:29 [notice] 121#121: exit
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:29 [notice] 120#120: exit
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:29 [notice] 1#1: signal 17 (SIGCHLD) received from 120
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:29 [notice] 1#1: worker process 120 exited with code 0
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:29 [notice] 1#1: signal 29 (SIGIO) received
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:29 [notice] 1#1: signal 17 (SIGCHLD) received from 121
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:29 [notice] 1#1: worker process 121 exited with code 0
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:29 [notice] 1#1: exit
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:29 [notice] 1#1: using the "epoll" event method
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:29 [notice] 1#1: nginx/1.30.9
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:29 [notice] 1#1: built by gcc 15.2.0 (Alpine 15.2.0)
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:29 [notice] 1#1: OS: Linux 7.3.5-1-default
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:29 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 524288:524288
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:29 [notice] 1#1: start worker processes
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:29 [notice] 1#1: start worker process 7
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:29 [notice] 1#1: start worker process 8
+rikkei-ss12-bai01-nginx  | 172.23.0.1 - - [26/Dec/2026:19:37:30 +0000] "GET / HTTP/1.1" 200 181 "-" "curl/8.23.0"
+rikkei-ss12-bai01-nginx  | 127.0.0.1 - - [26/Dec/2026:19:37:30 +0000] "GET / HTTP/1.1" 200 180 "-" "-"
+rikkei-ss12-bai01-nginx  | 172.23.0.1 - - [26/Dec/2026:19:37:30 +0000] "GET / HTTP/1.1" 421 173 "-" "curl/8.23.0"
+rikkei-ss12-bai01-nginx  | 172.23.0.1 - - [26/Dec/2026:19:37:30 +0000] "GET / HTTP/1.1" 200 187 "-" "curl/8.23.0"
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:31 [notice] 1#1: signal 1 (SIGHUP) received from 113, reconfiguring
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:31 [notice] 1#1: reconfiguring
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:31 [notice] 1#1: using the "epoll" event method
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:31 [notice] 1#1: start worker processes
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:31 [notice] 1#1: start worker process 119
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:31 [notice] 1#1: start worker process 120
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:31 [notice] 7#7: gracefully shutting down
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:31 [notice] 8#8: gracefully shutting down
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:31 [notice] 7#7: exiting
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:31 [notice] 8#8: exiting
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:31 [notice] 7#7: exit
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:31 [notice] 8#8: exit
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:31 [notice] 1#1: signal 17 (SIGCHLD) received from 8
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:31 [notice] 1#1: worker process 7 exited with code 0
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:31 [notice] 1#1: worker process 8 exited with code 0
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:31 [notice] 1#1: signal 29 (SIGIO) received
+rikkei-ss12-bai01-nginx  | 2026/12/26 19:37:31 [notice] 1#1: signal 17 (SIGCHLD) received from 7
+rikkei-ss12-bai01-nginx  | 172.23.0.1 - - [26/Dec/2026:19:37:31 +0000] "GET / HTTP/1.1" 200 181 "-" "curl/8.23.0"

@@ -1,0 +1,124 @@
+RIKKEI DEVOPS | MODULE 05 | SESSION 12 | EXERCISE 01
+Nginx syntax troubleshooting | isolated rootless Docker | port 18091
+
+Recorded actual command: nginx -t && nginx -s reload (inside scoped Compose)
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+
+2026/12/26 19:37:31 [notice] 113#113: signal process started
+
+exit_code=0
+
+Actual master/worker log excerpts:
+
+rikkei-ss12-bai01-nginx
+rikkei-ss12-bai01-nginx
+rikkei-ss12-bai01-nginx
+rikkei-ss12-bai01-nginx
+rikkei-ss12-bai01-nginx
+rikkei-ss12-bai01-nginx
+rikkei-ss12-bai01-nginx
+rikkei-ss12-bai01-nginx
+rikkei-ss12-bai01-nginx
+rikkei-ss12-bai01-nginx
+rikkei-ss12-bai01-nginx
+rikkei-ss12-bai01-nginx
+
+2026/12/26
+2026/12/26
+2026/12/26
+2026/12/26
+2026/12/26
+2026/12/26
+2026/12/26
+2026/12/26
+2026/12/26
+2026/12/26
+2026/12/26
+2026/12/26
+
+9)§
+9)§
+9)§
+9)§
+9)§
+9)§
+9)§
+9)§
+9)§
+9)§
+9)§
+9)§
+
+S13
+S13
+S13
+S13
+S13
+S13
+S13
+S13
+S13
+S13
+S13
+S13
+white_ember@Llocalhost:~/DevOps-—Lab/md05_ss12_bai_01>
+
+29
+29
+29
+29
+29
+31
+31
+31
+31
+31
+31
+31
+
+[notice]
+[notice]
+[notice]
+[notice]
+[notice]
+[notice]
+[notice]
+[notice]
+[notice]
+[notice]
+[notice]
+[notice]
+
+120#120: gracefully shutting down
+121#121: gracefully shutting down
+
+1#1:
+1#1:
+1#1:
+1#1:
+1#1:
+1#1:
+1#1:
+1#1:
+THT:
+8#8:
+
+start worker processes
+
+start worker process 7
+
+start worker process 8
+
+signal 1 (SIGHUP) received from 113, reconfiguring
+reconfiguring
+
+start worker processes
+
+start worker process 119
+
+start worker process 120
+
+gracefully shutting down
+
+gracefully shutting down

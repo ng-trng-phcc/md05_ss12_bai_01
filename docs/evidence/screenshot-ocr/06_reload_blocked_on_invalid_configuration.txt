@@ -1,0 +1,34 @@
+2026/12/26 19:37:30 [emerg] 49#49: invalid number of arguments in "proxy_pass" directive in /lab/legacy/app.conf:7
+nginx: [emerg] invalid number of arguments in "proxy_pass" directive in /lab/legacy/app.conf:7
+nginx: configuration file /lab/candidate-nginx.conf test failed
+
+validation_exit_code=1
+reload_invocations=0
+
+Actual HTTP response after the failed validation:
+HTTP/1.1 200 OK
+
+Server: nginx/1.30.9
+
+Date: Sat, 26 Dec 2026 19:37:30 GMT
+
+Content-Type: application/json; charset=utf-8
+Content-Length: 187
+
+Connection: keep-alive
+
+X-Upstream-App: rikkei-ss12-bai01-backend
+
+{
+"service": "rikkei-ss12-bai01-backend",
+"status": "ok",
+"port": 8080,
+"method": "GET",
+"bath": n/a
+"host": "example.com",
+"realIp": "172.23.0.1",
+"peer": "127.0.0.1"
+}
+
+The active on-disk configuration was NEVER replaced or restarted.
+white_ember@locaLlhost:~/DevOps-Lab/md05_ss12_bai_01>

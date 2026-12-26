@@ -1,0 +1,11 @@
+--- docs/legacy/app.conf	2026-12-27 01:59:30.090442477 +0700
++++ nginx/app.conf	2026-12-27 01:59:30.090442477 +0700
+@@ -3,7 +3,7 @@
+     server_name example.com;
+
+     location / {
+-        proxy_pass http://localhost:8080
++        proxy_pass http://localhost:8080;
+         proxy_set_header Host $host;
+         proxy_set_header X-Real-IP $remote_addr;
+     }

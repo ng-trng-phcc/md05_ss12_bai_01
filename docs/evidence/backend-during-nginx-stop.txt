@@ -1,0 +1,1 @@
+{"status":200,"service":"rikkei-ss12-bai01-backend"}

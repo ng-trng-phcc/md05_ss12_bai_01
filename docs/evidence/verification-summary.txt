@@ -1,0 +1,10 @@
+2026-12-27T02:37:28+07:00
+PASS: Nginx-only stop/start: backend namespace anchor and backend direct HTTP remain unchanged
+PASS: baseline: internal 8080 IPv4/IPv6, internal 80, published loopback 200, backend marker, Host selection
+PASS: preserved original; correction is exactly one semicolon; native reference identical
+PASS: original candidate rejected by Nginx parser (exit 1)
+PASS: negative && gate: reload NOT executed; same master/workers/container/backend; HTTP 200 continues
+PASS: corrected configuration validates (exit 0); actual gated nginx -s reload succeeds (exit 0)
+PASS: new worker generation; master PID/start time/container identity unchanged; backend unchanged
+PASS: final HTTP 200; backend origin and Host forwarding; nginx -T confirms corrected disk configuration; no live-master parser error
+OVERALL: PASS

@@ -1,0 +1,4 @@
+ Container rikkei-ss12-bai01-backend Waiting
+ Container rikkei-ss12-bai01-backend Healthy
+ Container rikkei-ss12-bai01-nginx Starting
+ Container rikkei-ss12-bai01-nginx Started

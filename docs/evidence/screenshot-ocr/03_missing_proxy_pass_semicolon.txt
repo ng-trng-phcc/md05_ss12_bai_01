@@ -1,0 +1,21 @@
+RIKKEI DEVOPS | MODULE 05 | SESSION 12 | EXERCISE 01
+Nginx syntax troubleshooting | isolated rootless Docker | port 18091
+
+Actual source diff: missing delimiter at legacy line 6; parser detects it at line 7.
+
+$ diff -u docs/legacy/app.conf nginx/app.conf
+--- docs/legacy/app.conf 2026-12-27 01:59:30.090442477 +0700
++++ nginx/app.conf 2026-12-27 01:59:30.090442477 +0700
+@@ -3,7 +3,7 @@
+server_name example.com;
+
+location / {
+= proxy_pass http://localhost: 8080
++ proxy_pass http://localhost: 8080;
+proxy_set_header Host $host;
+proxy_set_header X-Real-IP $remote_addr;
+
+}
+
+proxy_set_header Host $host; is already valid. The fix is ONE semicolon.
+white_ember@Llocalhost:~/DevOps-—Lab/md05_ss12_bai_01>

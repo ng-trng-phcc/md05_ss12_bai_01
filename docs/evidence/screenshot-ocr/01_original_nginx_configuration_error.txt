@@ -1,0 +1,32 @@
+RIKKEI DEVOPS | MODULE 05 | SESSION 12 | EXERCISE 01
+Nginx syntax troubleshooting | isolated rootless Docker | port 18091
+
+$ nl -ba docs/legacy/app.conf
+1 server {
+
+2 listen 80;
+
+3 server_name example.com;
+
+4
+
+5 location / {
+
+6 proxy_pass http://localhost: 8080
+
+7 proxy_set_header Host $host;
+
+8 proxy_set_header X-Real-IP $remote_addr;
+9 }
+
+10 }
+
+Actual recorded Nginx diagnostic (NOT the supplied assignment message) :
+
+2026/12/26 19:37:30 [emerg] 44#44: invalid number of arguments in "proxy_pass" directive in /lab/legacy/app.conf:7
+nginx: [emerg] invalid number of arguments in "proxy_pass" directive in /lab/legacy/app.conf:7
+
+nginx: configuration file /lab/candidate-nginx.conf test failed
+
+exit_code=1
+white_ember@Llocalhost:~/DevOps-—Lab/md05_ss12_bai_01>

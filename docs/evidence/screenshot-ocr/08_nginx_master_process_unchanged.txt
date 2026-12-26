@@ -1,0 +1,30 @@
+master_pid:
+before: 1
+after: 1
+master_start_ticks:
+before: 3010498
+after: 3010498
+master_start_utc:
+before: 2026-12-26T19:37:28.980000+00:00
+after: 2026-12-26T19:37:28.980000+00:00
+workers:
+before: [7, 8]
+after: [119, 120]
+backend_host_pid:
+before: 209266
+after: 209266
+
+Assertions from genuine runtime checks:
+container_id: True
+container_started_at: True
+host_master_pid: True
+master_pid: True
+master_start_ticks: True
+master_start_utc: True
+backend_id: True
+backend_started_at: True
+backend_host_pid: True
+new_workers: True
+services_running: True
+
+white_ember@locaLlhost:~/DevOps-Lab/md05_ss12_bai_01>

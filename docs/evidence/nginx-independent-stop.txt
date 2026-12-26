@@ -1,0 +1,2 @@
+ Container rikkei-ss12-bai01-nginx Stopping
+ Container rikkei-ss12-bai01-nginx Stopped

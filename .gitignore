@@ -1,0 +1,4 @@
+.runtime/
+.env
+*.swp
+__pycache__/

@@ -1,0 +1,31 @@
+RIKKEI DEVOPS | MODULE 05 | SESSION 12 | EXERCISE 01
+Nginx syntax troubleshooting | isolated rootless Docker | port 18091
+
+$ curl --noproxy '*' --max-time 5 -i -H 'Host: example.com' http://127.0.0.1:18091/
+HTTP/1.1 200 OK
+
+Server: nginx/1.30.9
+
+Date: Sat, 26 Dec 2026 19:37:46 GMT
+
+Content-Type: application/json; charset=utf-8
+
+Content-Length: 181
+
+Connection: keep-alive
+
+X-Upstream-App: rikkei-ss12-bai01-backend
+
+{
+"service": "rikkei-ss12-bai01-backend",
+"status": "ok",
+"port": 8080,
+"method": "GET",
+"bath": n/a
+"host": "example.com",
+"realIp": "172.23.0.1",
+"peer": Ws 9 5] UU
+}
+
+Request went to 127.0.0.1, NOT the public example.com website.
+white_ember@Llocalhost:~/DevOps-—Lab/md05_ss12_bai_01>

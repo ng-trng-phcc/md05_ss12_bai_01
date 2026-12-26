@@ -1,0 +1,30 @@
+RIKKEI DEVOPS | MODULE 05 | SESSION 12 | EXERCISE 01
+Nginx syntax troubleshooting | isolated rootless Docker | port 18091
+
+$ cat docs/evidence/verification-summary.txt (actual script run)
+
+2026-12-271T02:37:28+07:00
+
+PASS: Nginx-only stop/start: backend namespace anchor and backend direct HTTP remain unchanged
+
+PASS: baseline: internal 8080 IPv4/IPv6, internal 80, published loopback 200, backend marker, Host selection
+PASS: preserved original; correction is exactly one semicolon; native reference identical
+
+PASS: original candidate rejected by Nginx parser (exit 1)
+
+PASS: negative && gate: reload NOT executed; same master/workers/container/backend; HTTP 200 continues
+
+PASS: corrected configuration validates (exit 0); actual gated nginx -s reload succeeds (exit 0)
+
+PASS: new worker generation; master PID/start time/container identity unchanged; backend unchanged
+
+PASS: final HTTP 200; backend origin and Host forwarding; nginx -T confirms corrected disk configuration; no live-master p
+arser error
+
+OVERALL: PASS
+
+$ sha256sum nginx/app.conf nginx/sites-available/app.conf
+
+92c9eeafF46ef7d41Fc08a00 Fdb83c363e0e9030F4FF504199F6Fcf1I9c1Ibd74a7 nginx/app.conf
+92c9eeafF46ef7d41Fc08a00 Fdb83c363e0e9030F4FF504199F6Fcf19c1bd74a7 nginx/sites-available/app. conf
+white_ember@Llocalhost:~/DevOps-—Lab/md05_ss12_bai_01>

@@ -1,0 +1,5 @@
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+2026/12/26 19:37:31 [notice] 113#113: signal process started
+
+exit_code=0

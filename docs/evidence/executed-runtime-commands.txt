@@ -1,0 +1,15 @@
+docker compose -p rikkei-ss12-bai01 exec -T nginx nginx -t
+docker compose -p rikkei-ss12-bai01 stop nginx
+docker compose -p rikkei-ss12-bai01 start nginx
+docker compose -p rikkei-ss12-bai01 exec -T nginx nginx -t
+docker compose -p rikkei-ss12-bai01 exec -T nginx nginx -v
+curl --noproxy '*' --connect-timeout 2 --max-time 5 -i -H 'Host: example.com' http://127.0.0.1:18091/
+docker compose -p rikkei-ss12-bai01 exec -T backend node -e <internal dual-loopback HTTP assertions>
+docker compose -p rikkei-ss12-bai01 exec -T nginx nginx -t -c /lab/candidate-nginx.conf
+docker compose -p rikkei-ss12-bai01 exec -T nginx nginx -t -c /lab/candidate-nginx.conf && reload_action negative (records invocation then nginx -s reload)
+curl --noproxy '*' --connect-timeout 2 --max-time 5 -i -H 'Host: example.com' http://127.0.0.1:18091/
+docker compose -p rikkei-ss12-bai01 exec -T nginx nginx -t
+docker compose -p rikkei-ss12-bai01 exec -T nginx nginx -t && docker compose -p rikkei-ss12-bai01 exec -T nginx nginx -s reload
+timeout 15s docker compose -p rikkei-ss12-bai01 exec -T nginx nginx -t && timeout 15s docker compose -p rikkei-ss12-bai01 exec -T nginx nginx -s reload
+curl --noproxy '*' --connect-timeout 2 --max-time 5 -i -H 'Host: example.com' http://127.0.0.1:18091/
+docker compose -p rikkei-ss12-bai01 exec -T nginx nginx -T

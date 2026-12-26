@@ -1,0 +1,9 @@
+RIKKEI DEVOPS | MODULE 05 | SESSION 12 | EXERCISE 01
+Nginx syntax troubleshooting | isolated rootless Docker | port 18091
+
+$ docker compose -p rikkei-ss12-bai01 exec -T nginx nginx -t
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+
+Actual exit_code=0
+white_ember@Llocalhost:~/DevOps-—Lab/md05_ss12_bai_01>
